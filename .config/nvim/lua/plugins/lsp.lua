@@ -14,22 +14,17 @@ return {
           "heex",
           "elixir",
         },
-        vtsls = {
-          settings = {
-            typescript = {
-              tsserver = {
-                maxTsServerMemory = 8192,
-              },
-            },
-            vtsls = {
-              watchFiles = {
-                -- Exclude .next and node_modules from file watching
-                exclude = { "**/node_modules/**", "**/.next/**", "**/dist/**" },
-              },
-            },
+      },
+      tsc = {
+        settings = {
+          ["js/ts"] = {
+            referencesCodeLens = { enabled = false },
+            implementationsCodeLens = { enabled = false },
           },
         },
       },
+      biome = { enabled = false },
+      eslint = { enabled = false },
     },
   },
 }

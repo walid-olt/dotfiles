@@ -67,5 +67,5 @@ esac
 # run theme.py, then make open GTK apps (Thunar etc.) reload the new colors
 setsid -f bash -c '
     python3 "$HOME/.config/43pr/bin/theme.py" wallpaper "$1"
-    "$HOME/.config/43pr/bin/reload-gtk.sh"
+    "$HOME/.config/hypr/scripts/gtk-reload.sh"
 ' _ "$theme_img" >>"$HOME/.cache/43pr/theme.log" 2>&1

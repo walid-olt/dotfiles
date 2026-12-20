@@ -51,7 +51,6 @@ GENERATED_FILES=(
     "gtk-3.0/settings.ini"
     "gtk-4.0/settings.ini"
     "rofi/colors.rasi"
-    "quickshell/Theme.qml"
 )
 
 # System services: "package:unit". Enabled only if the package is installed.

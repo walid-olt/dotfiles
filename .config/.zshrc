@@ -98,3 +98,7 @@ fi
 # --------------------------------------------------
 
 theme() { python3 "$HOME/.config/43pr/bin/theme.py" "$@"; }
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/w/.local/bin:$PATH"

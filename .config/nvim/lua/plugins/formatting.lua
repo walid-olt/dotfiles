@@ -11,12 +11,6 @@ return {
       hpp = { "c_formatter_42" },
     },
     formatters = {
-      {
-        prettier = {
-          command = "pnpm",
-          args = { "dlx", "prettier", "--stdin-filepath", "$FILENAME" },
-        },
-      },
       c_formatter_42 = {
         command = "c_formatter_42",
         -- c_formatter_42 modifies files in-place or reads from stdin
